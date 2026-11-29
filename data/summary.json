@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1795956129,
+ "updated": 1795956429,
  "name": "Stux.Design Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 426,
-   "checked_at": 1795956128,
+   "ms": 233,
+   "checked_at": 1795956428,
    "last_change": {
     "at": 1793401878,
     "from": "down",
@@ -26,17 +26,17 @@
     "all": 99.701
    },
    "avg_ms": {
-    "24h": 314,
-    "7d": 804,
-    "30d": 536,
+    "24h": 311,
+    "7d": 800,
+    "30d": 535,
     "90d": 543,
     "all": 543
    },
    "totals": {
-    "checks": 1673,
-    "available": 1668,
-    "ms_sum": 905689,
-    "ms_n": 1668,
+    "checks": 1674,
+    "available": 1669,
+    "ms_sum": 905922,
+    "ms_n": 1669,
     "first": 1791482198
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://services.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 326,
-   "checked_at": 1795956128,
+   "ms": 115,
+   "checked_at": 1795956428,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -62,17 +62,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 143,
+    "24h": 142,
     "7d": 167,
     "30d": 175,
     "90d": 175,
     "all": 175
    },
    "totals": {
-    "checks": 584,
-    "available": 584,
-    "ms_sum": 102022,
-    "ms_n": 584,
+    "checks": 585,
+    "available": 585,
+    "ms_sum": 102137,
+    "ms_n": 585,
     "first": 1794000471
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://global.media.stux.design/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 165,
-   "checked_at": 1795956128,
+   "ms": 366,
+   "checked_at": 1795956428,
    "last_change": {
     "at": 1791482198,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 268,
+    "24h": 271,
     "7d": 237,
     "30d": 237,
     "90d": 265,
     "all": 265
    },
    "totals": {
-    "checks": 1673,
-    "available": 1673,
-    "ms_sum": 443497,
-    "ms_n": 1673,
+    "checks": 1674,
+    "available": 1674,
+    "ms_sum": 443863,
+    "ms_n": 1674,
     "first": 1791482198
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://soonpage.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 135,
-   "checked_at": 1795956128,
+   "ms": 128,
+   "checked_at": 1795956428,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 197,
+    "24h": 194,
     "7d": 178,
     "30d": 175,
     "90d": 175,
     "all": 175
    },
    "totals": {
-    "checks": 584,
-    "available": 584,
-    "ms_sum": 102012,
-    "ms_n": 584,
+    "checks": 585,
+    "available": 585,
+    "ms_sum": 102140,
+    "ms_n": 585,
     "first": 1794000471
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://maintenancepage.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 132,
-   "checked_at": 1795956128,
+   "ms": 107,
+   "checked_at": 1795956428,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 164,
-    "7d": 159,
+    "24h": 162,
+    "7d": 158,
     "30d": 171,
     "90d": 171,
     "all": 171
    },
    "totals": {
-    "checks": 584,
-    "available": 584,
-    "ms_sum": 99865,
-    "ms_n": 584,
+    "checks": 585,
+    "available": 585,
+    "ms_sum": 99972,
+    "ms_n": 585,
     "first": 1794000471
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://servicepage.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 126,
-   "checked_at": 1795956128,
+   "ms": 105,
+   "checked_at": 1795956428,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 189,
+    "24h": 186,
     "7d": 176,
     "30d": 176,
     "90d": 176,
     "all": 176
    },
    "totals": {
-    "checks": 584,
-    "available": 584,
-    "ms_sum": 102941,
-    "ms_n": 584,
+    "checks": 585,
+    "available": 585,
+    "ms_sum": 103046,
+    "ms_n": 585,
     "first": 1794000471
    },
    "incident": null
@@ -224,7 +224,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 30,
-  "every": 2954
+  "checks": 31,
+  "every": 2866
  }
 }
