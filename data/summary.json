@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798387709,
+ "updated": 1798388009,
  "name": "Stux.Design Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 364,
-   "checked_at": 1798387709,
+   "ms": 207,
+   "checked_at": 1798388009,
    "last_change": {
     "at": 1798081911,
     "from": "down",
@@ -20,23 +20,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 96.363,
-    "30d": 95.38,
-    "90d": 98.43,
-    "all": 98.43
+    "7d": 96.38,
+    "30d": 95.386,
+    "90d": 98.431,
+    "all": 98.431
    },
    "avg_ms": {
-    "24h": 369,
-    "7d": 393,
+    "24h": 364,
+    "7d": 392,
     "30d": 357,
     "90d": 495,
     "all": 495
    },
    "totals": {
-    "checks": 2294,
-    "available": 2258,
-    "ms_sum": 1118633,
-    "ms_n": 2258,
+    "checks": 2295,
+    "available": 2259,
+    "ms_sum": 1118840,
+    "ms_n": 2259,
     "first": 1791482198
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://services.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 370,
-   "checked_at": 1798387709,
+   "ms": 163,
+   "checked_at": 1798388009,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -69,10 +69,10 @@
     "all": 166
    },
    "totals": {
-    "checks": 1205,
-    "available": 1205,
-    "ms_sum": 199962,
-    "ms_n": 1205,
+    "checks": 1206,
+    "available": 1206,
+    "ms_sum": 200125,
+    "ms_n": 1206,
     "first": 1794000471
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://global.media.stux.design/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 258,
-   "checked_at": 1798387709,
+   "ms": 52,
+   "checked_at": 1798388009,
    "last_change": {
     "at": 1791482198,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 197,
+    "24h": 193,
     "7d": 220,
     "30d": 225,
     "90d": 253,
     "all": 253
    },
    "totals": {
-    "checks": 2294,
-    "available": 2294,
-    "ms_sum": 580875,
-    "ms_n": 2294,
+    "checks": 2295,
+    "available": 2295,
+    "ms_sum": 580927,
+    "ms_n": 2295,
     "first": 1791482198
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://soonpage.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 321,
-   "checked_at": 1798387709,
+   "ms": 142,
+   "checked_at": 1798388009,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -141,10 +141,10 @@
     "all": 169
    },
    "totals": {
-    "checks": 1205,
-    "available": 1205,
-    "ms_sum": 203839,
-    "ms_n": 1205,
+    "checks": 1206,
+    "available": 1206,
+    "ms_sum": 203981,
+    "ms_n": 1206,
     "first": 1794000471
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://maintenancepage.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 71,
-   "checked_at": 1798387709,
+   "ms": 125,
+   "checked_at": 1798388009,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -177,10 +177,10 @@
     "all": 164
    },
    "totals": {
-    "checks": 1205,
-    "available": 1205,
-    "ms_sum": 197235,
-    "ms_n": 1205,
+    "checks": 1206,
+    "available": 1206,
+    "ms_sum": 197360,
+    "ms_n": 1206,
     "first": 1794000471
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://servicepage.stux.design/",
    "status": "up",
    "code": 200,
-   "ms": 76,
-   "checked_at": 1798387709,
+   "ms": 117,
+   "checked_at": 1798388009,
    "last_change": {
     "at": 1794000471,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 130,
+    "24h": 129,
     "7d": 160,
     "30d": 170,
     "90d": 172,
     "all": 172
    },
    "totals": {
-    "checks": 1205,
-    "available": 1205,
-    "ms_sum": 207578,
-    "ms_n": 1205,
+    "checks": 1206,
+    "available": 1206,
+    "ms_sum": 207695,
+    "ms_n": 1206,
     "first": 1794000471
    },
    "incident": null
@@ -224,7 +224,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 38,
-  "every": 2297
+  "checks": 39,
+  "every": 2245
  }
 }
