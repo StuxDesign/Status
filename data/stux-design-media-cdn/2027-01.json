@@ -1,3 +1,4 @@
 {"monitor":"stux-design-media-cdn","month":"2027-01","fields":["t","status","code","ms"],"checks":[
-[1798763037,"up",200,418]
+[1798763037,"up",200,418],
+[1798763337,"up",200,140]
 ]}
